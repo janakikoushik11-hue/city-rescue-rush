@@ -1,0 +1,116 @@
+{
+  "title": "City Rescue Rush",
+  "language": [
+    "en",
+    "te"
+  ],
+  "hook": "Solve ten city waste missions",
+  "game_overview": "A single-player 2D pixel-art arcade dispatch game where players manage Smart Bin QR alerts, solve ten medium-difficulty waste missions tracked by a live stop clock, and learn with Eco Bot.",
+  "artstyle": "pixelated",
+  "genre": "trivia",
+  "winning_condition": "Complete all ten dispatch missions and score 70 or more points out of 100 to earn the Golden City Trophy celebration, while aiming for a fast stop-clock time.",
+  "losing_condition": "Scoring below 70 points out of 100 results in a City Trainee debrief instead of the Golden Trophy.",
+  "player_mode": "single_player",
+  "supported_orientations": [
+    "landscape"
+  ],
+  "input_methods": [
+    "touch",
+    "mouse",
+    "keyboard",
+    "dpad"
+  ],
+  "score_options": {
+    "score_type": "points",
+    "score_order": "higher_is_better"
+  },
+  "low_end_device_support": true,
+  "mobile_playable": true,
+  "tv_playable": true,
+  "content_descriptors": [],
+  "controls": [
+    {
+      "input": "Mouse Click / Touch Tap",
+      "action": "Select mission dispatch answer, open Eco Bot assistant, inspect Smart Bin QR status, or navigate menus."
+    },
+    {
+      "input": "Keys 1-4 / D-Pad + Enter",
+      "action": "Highlight and submit one of the four dispatch decision options for the active mission."
+    },
+    {
+      "input": "Key E / Virtual Eco Bot Button",
+      "action": "Toggle the Eco Bot AI assistant drawer for hints, rules, and English/Telugu explanations."
+    },
+    {
+      "input": "Key Q / Virtual QR Button",
+      "action": "Open the Smart Bin QR Scanner & Waste Guide panel."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Design Pillars",
+      "content": "1. Pure Single-Player Focus: Independent local session with zero multiplayer, room codes, or PvP dependencies. 2. Clean Dark Pixel-Arcade Backdrop: Solid dark slate background with zero distracting scenery, trucks, or street characters, keeping 100% focus on crisp pixel UI cards, particle bursts, Eco Bot, and Smart Bin QR tools, paired with Web Audio SFX and zero BGM. 3. Stop-Clock Dispatching: Ten medium-difficulty municipal waste missions (10 pts each, 100 max), tracked by an upward-counting stop clock with zero forced timeouts. 4. All-on-One-Screen Responsiveness: High-contrast solid dark question and option cards sized to fit mobile and desktop viewports cleanly without scrolling. 5. Bilingual Smart Assistance: Eco Bot provides non-spoiler hints and waste-management concepts in simple English and Telugu.",
+      "summary": "Single-player pixel-art civic arcade clarity, stop-clock speed tracking, and clutter-free all-on-one-screen UX."
+    },
+    {
+      "title": "Core Loop",
+      "content": "1. Start Screen: Clean standalone screen over the dark pixel backdrop displaying only the CITY RESCUE RUSH title, Player Name input, START GAME button, and HOW TO PLAY button (zero background HUD, zero QR/Eco Bot buttons on Home). 2. Active Mission: One of 10 sequential medium-difficulty missions appears with the top HUD (Name, Mission X/10, Score/100, Stop Clock, Menu), opaque dark question box, 4 concise options, and Eco Bot / Smart Bin QR buttons. 3. Lock & Feedback: Submitting an answer locks choices immediately, awards 10 points if correct or 0 if wrong, and triggers feedback. 4. Results: Clean standalone Results page (with zero background HUD, mission counter, or menu button behind it) showing Player Name, Final Score/100, Total Stop-Clock Time, Correct, Incorrect, Missed counts, performance message, Golden Trophy celebration for >=70, Play Again, and Return to Home.",
+      "summary": "Clean Start Screen -> Solve 10 stop-clock missions on one screen -> Standalone Final Results with trophy."
+    },
+    {
+      "title": "Eco Bot AI Assistant & Smart Bin QR",
+      "content": "Eco Bot and Smart Bin QR tools are accessible throughout all 10 active dispatch missions via dedicated pixel buttons. Eco Bot explains How to Play, explains all 10 missions, explains the 100-point scoring system (10 pts per mission), teaches waste management concepts, and delivers smart contextual hints in simple English and Telugu WITHOUT ever revealing the correct answer option before submission.",
+      "summary": "Bilingual (English & Telugu) AI guide and Smart Bin QR verification tools available during active gameplay."
+    },
+    {
+      "title": "Movement & Scrolling Alignment",
+      "content": "Scrolling Axis: Horizontal (left-to-right ambient city street flow along the bottom of the 2D canvas). Asset Orientation: Side-profile view; vehicles and Eco Ranger face right (3 o'clock) and flip horizontally only when patrolling left. Movement Physics: Smooth constant-velocity sprite traversal for the recycling truck and parallax clouds, plus crisp step-cycle animation for the Eco Ranger and pulsing LED indicators on Smart Bins. Camera Behavior: Static full-viewport side-profile diorama framing the city skyline, street, and interactive HUD panels.",
+      "summary": "Side-profile 2D city canvas with continuous horizontal vehicle and cloud motion."
+    },
+    {
+      "title": "Visual Hierarchy & Layering",
+      "content": "Background Layer uses a clean, solid dark slate backdrop (#070B14) with subtle pixel particle effects on answer feedback and trophy celebrations, zero skyline clutter, and zero street vehicles or characters so foreground typography and mission options stand out effortlessly.",
+      "summary": "Clean solid dark backdrop with subtle pixel celebration particles and high-contrast pixel HUD cards."
+    },
+    {
+      "title": "Characters & Entities",
+      "content": "Eco Bot (AI Assistant): Friendly pixel-art robot with leaf antenna and cyan visor offering bilingual guidance. Smart Bin QR Unit: Solar-powered pixel waste bin with QR tag displayed inside the Smart Bin QR Inspector and telemetry badges. Golden City Trophy: Pixel-art championship cup awarded on the Final Results celebration screen for high scores (>=70).",
+      "summary": "Eco Bot AI mascot, Smart Bin QR unit, and Golden City Trophy."
+    },
+    {
+      "title": "Fairness Tools",
+      "content": "1. Upward-counting Stop Clock showing current mission time and total elapsed time with zero pressure timeouts. 2. High-contrast opaque dark navy question box with crisp border and bright readable text. 3. Non-spoiler Eco Bot hint button with bilingual English/Telugu toggle. 4. Smart Bin QR Inspector modal. 5. Strict single-answer lock preventing accidental double clicks or multi-submissions.",
+      "summary": "Stop-clock elapsed timer, high-contrast solid dark question box, QR telemetry hints, and single-submission lock."
+    },
+    {
+      "title": "Juice & Game Feel",
+      "content": "Anticipation/Input Juice: Tactile pixel button press depresses (2px-4px border shadow shift) and subtle hover highlight. State Change Juice: Countdown pulse and warning chime during final 5 seconds; recycling truck honks and drives across when dispatching. Impact/Resolution Juice: Correct answers trigger emerald pixel particle bursts, floating '+15 PTS' / '+20 PTS' text, and upbeat chiptune fanfare; incorrect or expired missions trigger an amber alert flash and gentle buzzer; scores >=70 launch a celebratory pixel-art Golden Trophy confetti shower.",
+      "summary": "Crisp pixel feedback, confetti/particle bursts, screen bounce, and 8-bit Web Audio SFX."
+    },
+    {
+      "title": "Social Mechanics & Audience",
+      "content": "Purely single-player experience playable on one device (mobile or desktop) with personalized player name badge, local best-score tracking, and bilingual English/Telugu accessibility.",
+      "summary": "Single-player educational civic arcade designed for students, families, and eco-learners."
+    },
+    {
+      "title": "Accessibility",
+      "content": "Full bilingual toggle (Simple English and Telugu) inside Eco Bot and optional UI labels; large touch targets (>=44px); full keyboard shortcuts (1-4, Enter, Arrows, E, Q); high-contrast text on dark slate cards with clear icon badges alongside color cues.",
+      "summary": "Bilingual English & Telugu support, keyboard/touch/mouse navigation, and high-contrast pixel UI."
+    },
+    {
+      "title": "Structural Integrity",
+      "content": "Deterministic React + Canvas state machine with zero multiplayer/room-code screens. Clean resets on Play Again and Return to Home, clearing timers, mission locks, and score counters safely. LocalStorage saves personal best score.",
+      "summary": "Clean state machine: Home -> How To Play / QR Inspector -> 6 Missions -> Final Results -> Replay/Home."
+    },
+    {
+      "title": "Virtual Touch Controls Implementation",
+      "content": "Conditionally render mobile-friendly quick-action touch controls (D-Pad/Option Cycle + Eco Bot + QR buttons) when mobile is detected via useIsMobile(). Apply touch-none CSS class and pointer-events-auto strictly on interactive <button> elements (never on full-screen flex wrappers), and wire onPointerDown, onPointerUp, onPointerLeave, and onPointerCancel cleanly alongside direct large-target tapping on mission answer cards.",
+      "summary": "Responsive mobile touch buttons and safe pointer handling."
+    },
+    {
+      "title": "Ten Dispatch Missions & Scoring",
+      "content": "Ten medium-difficulty missions (10 points each = 100 max): 1. Priority Dispatch, 2. Vehicle Delay, 3. Road Blockage, 4. Repeated Reports, 5. Collection Verification, 6. Wet & Dry Sorting, 7. E-Waste Safety, 8. Compost Loop, 9. Park Cleanup, and 10. Final City Plan.",
+      "summary": "Ten sequential medium-difficulty missions worth 10 points each (100 points total) tracked by an upward-counting stop clock."
+    }
+  ]
+}

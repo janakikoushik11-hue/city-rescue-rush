@@ -1,0 +1,58 @@
+[
+  {
+    "id": "smart_bin_qr",
+    "name": "Smart Bin QR Unit",
+    "art_style": "pixelated",
+    "category": null,
+    "media_type": "image_other",
+    "description": "Smart Bin QR Unit",
+    "aspect_ratio": "1:1",
+    "usage": "Displayed along the city sidewalk on the canvas and inside the Smart Bin QR Scanner and telemetry panels.",
+    "chroma_key": true,
+    "prompt": "Tall rectangular solar-powered smart waste recycling bin with a sloped emerald-green lid, brushed metallic silver-gray body, glowing cyan LED fill-level bar near the top, and a crisp square black-and-white QR code plaque mounted on the front face, crisp 16-bit pixel art, centered with generous empty margins. Side-profile view.",
+    "actions": null,
+    "resolution": "1K"
+  },
+  {
+    "id": "eco_bot_mascot",
+    "name": "Eco Bot AI Mascot",
+    "art_style": "pixelated",
+    "category": null,
+    "media_type": "image_other",
+    "description": "Eco Bot AI Mascot",
+    "aspect_ratio": "1:1",
+    "usage": "Icon and animated avatar for the Eco Bot AI assistant button and bilingual English/Telugu chat drawer.",
+    "chroma_key": true,
+    "prompt": "Squat friendly cubic-headed eco-assistant robot mascot with rounded teal-and-white armored chassis, wide dark visor screen showing bright glowing cyan smiling eyes, tiny green two-leaf sprout antenna on top of the head, and a glowing emerald recycling emblem on the chest plate, crisp 16-bit pixel art, symmetrical upright silhouette centered with generous empty margins. Side-profile view.",
+    "actions": null,
+    "resolution": "1K"
+  },
+  {
+    "id": "pixel_trophy",
+    "name": "Golden City Trophy",
+    "art_style": "pixelated",
+    "category": null,
+    "media_type": "image_other",
+    "description": "Golden City Trophy",
+    "aspect_ratio": "1:1",
+    "usage": "Displayed on the Final Results celebration screen when the player achieves a high score of 70 points or above.",
+    "chroma_key": true,
+    "prompt": "Symmetrical ornate golden pixel-art championship cup trophy with wide metallic chalice, twin curved handles, a glowing faceted emerald gem embedded in the center, and a stepped dark-mahogany and brass pedestal base, crisp 16-bit pixel art, centered with generous empty margins. Side-profile view.",
+    "actions": null,
+    "resolution": "1K"
+  },
+  {
+    "id": "road_barrier",
+    "name": "Road Blockage Barrier",
+    "art_style": "pixelated",
+    "category": null,
+    "media_type": "image_other",
+    "description": "Road Blockage Barrier",
+    "aspect_ratio": "1:1",
+    "usage": "Rendered on the street canvas during Road Blockage and Vehicle Delay missions to visually illustrate traffic obstacles.",
+    "chroma_key": true,
+    "prompt": "Compact trapezoidal orange-and-white diagonal striped municipal roadwork barricade with sturdy dark charcoal support legs and a glowing amber caution beacon mounted on top, crisp 16-bit pixel art, centered with generous empty margins. Side-profile view.",
+    "actions": null,
+    "resolution": "1K"
+  }
+]
